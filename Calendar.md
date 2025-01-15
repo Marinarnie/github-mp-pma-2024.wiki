@@ -1,6 +1,6 @@
 # Struktura projektu
 
-[] MainActivity.kt – Hlavní obrazovka s kalendářem a seznamem událostí
+[ ] MainActivity.kt – Hlavní obrazovka s kalendářem a seznamem událostí
 
 [] EventAdapter.kt – Adaptér pro zobrazení seznamu událostí
 
